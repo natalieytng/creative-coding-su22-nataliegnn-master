@@ -1,0 +1,58 @@
+html,
+body {
+  font-family: Helvetica;
+  margin: 0;
+  padding: 0;
+}
+
+#ui {
+  left: 50%;
+  position: fixed;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+h1,
+#message-panel,
+#tile-board,
+#visual-keyboard {
+  text-align: center;
+}
+
+.row {
+  display: flex;
+}
+
+.tile {
+  align-items: center;
+  border: solid rgb(211,214,218);
+  display: flex;
+  font-size: 32px;
+  font-weight: bold;
+  justify-content: center;
+  margin: 3px;
+  min-height: 62px;
+  min-width: 62px;
+}
+
+.tile-filled {
+  border: solid gray;
+}
+
+.letter-gray {
+  background-color: rgb(133,136,138);
+  border: solid rgb(133,136,138);
+  color: white;
+}
+
+.letter-green {
+  background-color: rgb(106,169,100);
+  border: solid rgb(106,169,100);
+  color: white;
+}
+
+.letter-yellow {
+  background-color: rgb(201,180,88);
+  border: solid rgb(201,180,88);
+  color: white;
+}

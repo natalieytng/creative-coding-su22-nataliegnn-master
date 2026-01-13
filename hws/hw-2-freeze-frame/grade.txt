@@ -1,0 +1,12 @@
+HW2 - Freeze Frame
+https://github.com/UChicago-PL/creative-coding-su22-nataliegnn/pull/3
+Score: 10 / 10
+
+Has timestamp in text (1.5): 1.5
+Has screenshot (1.5): 1.5
+Accurate recreation (5): 5
+Code style (2): 2
+Other deductions or additions: 
+
+COMMENTS: 
+Wonderful job! You chose a really cool freeze frame, and executed it perfectly. I'm particularly impressed by the way that you decided to implement drawing the letters, that's a really great use of arrays! Keep up the awesome work.

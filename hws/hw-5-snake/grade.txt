@@ -1,0 +1,20 @@
+HW5 - Snake
+https://editor.cs111.org/nataliegnn/sketches/He62jnlP_
+Score: 9 / 10
+
+GAMEPLAY CORRECTNESS Rectangular grid (0.5): 0.5
+Snake moves correctly (1): 1
+Apples appear appropriately (1): 0.5
+Snake can eat apples (1): 1
+Score is displayed (0.5): 0.5
+Collisions end the game (1): 1
+All interactions (start, pause/resume, restart) work correctly (1): 1
+CODE DESIGN Relevant game params are usable (cellsize, rows, cols, speed) (1): 1
+Usage of language features (1): 1
+Lint passes (0.5): 0.5
+ADDITIONAL Screenshot is present (0.5): 0
+Design decisions documented (1): 1
+Other deductions or additions: 
+
+COMMENTS: 
+Your sketch is BEAUTIFUL! I love how heavily you themed it, with the custom font and different colors. And both the gameplay and code are also super polished. There's a point deduction for not including a screenshot of your game and for having a slight error in your apple generating function, but keep up the great work!

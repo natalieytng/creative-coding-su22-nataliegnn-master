@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Oh My Wordle!</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.3.1/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/UChicago-PL/cs11111-assets/wordle/words.js"></script>
+    <script src="sketch.js"></script>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <meta charset="utf-8" />
+  
+<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/UChicago-PL/cs11111-assets/prelude.js" ></script>
+</head>
+  <body>
+    <div id="ui">
+
+      <h1>Oh My Wordle!</h1>
+
+      <!-- Message Panel -->
+      <p id="message-panel">A place to display messages...</p>
+
+      <!-- Tile Board -->
+      <div id="tile-board">
+        <div class="row">
+          <span class="tile"></span>
+          <span class="tile"></span>
+          <span class="tile"></span>
+          <span class="tile"></span>
+          <span class="tile"></span>
+        </div>
+        <div class="row">
+          <span class="tile"></span>
+          <span class="tile"></span>
+          <span class="tile"></span>
+          <span class="tile"></span>
+          <span class="tile"></span>
+        </div>
+        <div class="row">
+          <span class="tile"></span>
+          <span class="tile"></span>
+          <span class="tile"></span>
+          <span class="tile"></span>
+          <span class="tile"></span>
+        </div>
+        <div class="row">
+          <span class="tile"></span>
+          <span class="tile"></span>
+          <span class="tile"></span>
+          <span class="tile"></span>
+          <span class="tile"></span>
+        </div>
+        <div class="row">
+          <span class="tile"></span>
+          <span class="tile"></span>
+          <span class="tile"></span>
+          <span class="tile"></span>
+          <span class="tile"></span>
+        </div>
+        <div class="row">
+          <span class="tile"></span>
+          <span class="tile"></span>
+          <span class="tile"></span>
+          <span class="tile"></span>
+          <span class="tile"></span>
+        </div>
+      </div>
+
+      <!-- Visual Keyboard -->
+      <div id="visual-keyboard">
+        <div>
+          <button onclick="keyOrButtonPressed('Q');" id="Q">Q</button>
+          <button onclick="keyOrButtonPressed('W');" id="W">W</button>
+          <button onclick="keyOrButtonPressed('E');" id="E">E</button>
+          <button onclick="keyOrButtonPressed('R');" id="R">R</button>
+          <button onclick="keyOrButtonPressed('T');" id="T">T</button>
+          <button onclick="keyOrButtonPressed('Y');" id="Y">Y</button>
+          <button onclick="keyOrButtonPressed('U');" id="U">U</button>
+          <button onclick="keyOrButtonPressed('I');" id="I">I</button>
+          <button onclick="keyOrButtonPressed('O');" id="O">O</button>
+          <button onclick="keyOrButtonPressed('P');" id="P">P</button>
+        </div>
+        <div>
+          <button onclick="keyOrButtonPressed('A');" id="A">A</button>
+          <button onclick="keyOrButtonPressed('S');" id="S">S</button>
+          <button onclick="keyOrButtonPressed('D');" id="D">D</button>
+          <button onclick="keyOrButtonPressed('F');" id="F">F</button>
+          <button onclick="keyOrButtonPressed('G');" id="G">G</button>
+          <button onclick="keyOrButtonPressed('H');" id="H">H</button>
+          <button onclick="keyOrButtonPressed('J');" id="J">J</button>
+          <button onclick="keyOrButtonPressed('K');" id="K">K</button>
+          <button onclick="keyOrButtonPressed('L');" id="L">L</button>
+        </div>
+        <div>
+          <button onclick="keyOrButtonPressed('Enter');">⏎</button>
+          <button onclick="keyOrButtonPressed('Z');" id="Z">Z</button>
+          <button onclick="keyOrButtonPressed('X');" id="X">X</button>
+          <button onclick="keyOrButtonPressed('C');" id="C">C</button>
+          <button onclick="keyOrButtonPressed('V');" id="V">V</button>
+          <button onclick="keyOrButtonPressed('B');" id="B">B</button>
+          <button onclick="keyOrButtonPressed('N');" id="N">N</button>
+          <button onclick="keyOrButtonPressed('M');" id="M">M</button>
+          <button onclick="keyOrButtonPressed('Backspace');">⌫</button>
+        </div>
+      </div>
+
+    </div>
+  </body>
+</html>

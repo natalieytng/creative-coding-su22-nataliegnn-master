@@ -1,0 +1,24 @@
+HW6 - Wordle
+https://editor.cs111.org/nataliegnn/sketches/_Zzjb185E
+Score: 10 / 10
+
+Typing places letters on tiles (1.5): 1.5
+Non-letter characters are ignored (0.5): 0.5
+Letters displayed in upper case (0.5): 0.5
+Cannot add more than 5 letters (0.5): 0.5
+Letters can be deleted (0.5): 0.5
+Error: Not enough letters (0.5): 0.5
+Error: Not in word list (0.5): 0.5
+Error: Repeat letters not allowed, unless attempting extra credit (0.5): 0.5
+Letters are colored appropriately (1.5): 1.5
+User can win or lose appropriately (1): 0.5
+Messages are displayed only temporarily (0.5): 0
+Visual keyboard is clickable (0.5): 0.5
+Extra credit: Repeat letters (0): 0
+Extra credit: Visual keyboard colors (0): 1
+Lint passes (0.5): 0.5
+Usage of language features (1): 1
+Other deductions or additions: 
+
+COMMENTS: 
+Great job! Your wordle runs well, and your code is really neat. There's a deduction for the disappearing messages not working, and for not having a "game over" message, but you make up for it by getting the keyboard coloring extra credit! Keep up the great work!

@@ -1,0 +1,18 @@
+HW4 - Book of Patterns
+https://editor.cs111.org/nataliegnn/sketches/vEsm-GmUe
+Score: 9.25 / 10
+
+VISUAL CORRECTNESS Pattern 2 - Polka Dots (1): 1
+Pattern 3 - Checks (1): 1
+Pattern 4 - Plaid (1): 1
+Pattern 5 - Chevrons (1): 0.75
+Pattern 6 - Harlequin (1): 0.75
+Pattern 7 - Argyle (1): 0.75
+Pattern 8 - Honeycomb (1): 1
+CODE Nested for-loops (1.5): 1.5
+Code style (1): 1
+Passes lint (0.5): 0.5
+Other deductions or additions: 
+
+COMMENTS: 
+Amazing job! I really like all of your patterns, and your code is super neat. The only point deductions are for not having at least a 2x2 grid of shapes per square for some patterns (you have a 2x1 grid for argyle/harlequin and a 1x2 grid for chevron). But other than that, keep up the great work!

@@ -1,0 +1,23 @@
+HW7 - Typoglycemia
+https://editor.cs111.org/nataliegnn/sketches/7Tci4SJ8k
+Score: 9.5 / 10
+
+CORRECTNESS Right number and form of sentences (2): 2
+ TYPO GENERATION All conditions are correct (1): 1
+Spaces maintained (0.5): 0.5
+Capitalization maintained (0.25): 0.25
+Punctuation maintained (0.25): 0.25
+ USER INTERFACE Start screen (0.2): 0.2
+Survey flow works correctly (2): 2
+Conditions are randomly selected (0.4): 0.4
+End screen (0.2): 0.2
+Effort to make the UI look nice (0.2): 0.2
+ DATABASE Task completion objects formatted correctly (0.75): 0.75
+Timing computed correctly (0.25): 0.25
+Firebase integration (0.5): 0
+ CODE STYLE Usage of language features (1): 1
+Lint passes (0.5): 0.5
+Other deductions or additions: 
+
+COMMENTS: 
+Amazing job! Your survey was a lot of fun, and your code is super neat, as always. You've met nearly all of the requirements, and the only deduction is for not having code that saves the responses to Firebase. But anyway, great job on this assignment, and great job overall in this course, I hope you keep coding in the future 😁

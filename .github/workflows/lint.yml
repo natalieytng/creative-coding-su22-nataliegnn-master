@@ -1,0 +1,67 @@
+name: LintSubmission
+
+on: pull_request
+
+jobs:
+  lintJS:
+    name: Lint JS Files
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - name: Use Node.js
+        uses: actions/setup-node@v1
+        with:
+          node-version: "16.x"
+      - run: npm install jshint@2.11.0
+      - name: lint files
+        run: |
+          URL="https://api.github.com/repos/${GITHUB_REPOSITORY}/pulls/${{ github.event.pull_request.number }}/files"
+          FILES=$(curl -H "Authorization: token ${{ secrets.GITHUB_TOKEN }}" -s -X GET -G $URL | jq -r ".[] | .filename")
+          for file in $FILES; do
+            if [ ${file: -3} == ".js" ]; then
+              npx jshint $file
+            fi
+          done
+  lintCSS:
+    name: Lint CSS Files
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - name: Use Node.js
+        uses: actions/setup-node@v1
+        with:
+          node-version: "16.x"
+      - run: npm install csslint@1.0.5
+      - name: lint css
+        shell: bash
+        run: |
+          URL="https://api.github.com/repos/${GITHUB_REPOSITORY}/pulls/${{ github.event.pull_request.number }}/files"
+          FILES=$(curl -H "Authorization: token ${{ secrets.GITHUB_TOKEN }}" -s -X GET -G $URL | jq -r ".[] | .filename")
+          for file in $FILES; do
+            if [ ${file: -4} == ".css" ]; then
+              OUTPUT=$(npx csslint $file)
+              echo $OUTPUT
+              if [[ "$OUTPUT" =~ .*("warning at"|"error at").* ]]; then
+                exit 1
+              fi
+            fi
+          done
+  lintHTML:
+    name: Lint HTML Files
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - name: Use Node.js
+        uses: actions/setup-node@v1
+        with:
+          node-version: "16.x"
+      - run: npm install htmlhint@0.10.1
+      - name: lint html
+        run: |
+          URL="https://api.github.com/repos/${GITHUB_REPOSITORY}/pulls/${{ github.event.pull_request.number }}/files"
+          FILES=$(curl -H "Authorization: token ${{ secrets.GITHUB_TOKEN }}" -s -X GET -G $URL | jq -r ".[] | .filename")
+          for file in $FILES; do
+            if [ ${file: -5} == ".html" ]; then
+              npx htmlhint $file
+            fi
+          done

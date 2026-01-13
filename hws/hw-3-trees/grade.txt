@@ -1,0 +1,13 @@
+HW3 - Trees
+https://editor.cs111.org/nataliegnn/sketches/9slEuZ-2q
+Score: 10 / 10
+
+CORRECTNESS Appears to be a tree (2): 2
+Curves (2): 2
+Balance (2): 2
+ CODE STYLE Language use (2): 2
+Passes lint (2): 2
+Other deductions or additions: 
+
+COMMENTS: 
+Amazing job! Your tree is very aesthetic, and your code is really well thought out. I really like the way you stored the points! Keep up the great work.

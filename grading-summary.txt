@@ -1,0 +1,18 @@
+Student: nataliegnn
+
+Homeworks 
+hw-1-color-wheel (10%)            : 100% 
+hw-2-freeze-frame (10%)           : 100% 
+hw-3-trees (10%)                  : 100% 
+hw-4-book-of-patterns (10%)       : 92.5% 
+hw-5-snake (10%)                  : 90% 
+hw-6-wordle (10%)                 : 100% 
+hw-7-typoglycemia (10%)           : 95% 
+
+Attendance                        : 9.62 / 10
+Participation                     : 10   / 10
+Exercises                         : 9.8  / 10
+Extra credit survey               : 0    / 0
+
+Overall score                     : 97.2 / 100
+Final grade                       : A

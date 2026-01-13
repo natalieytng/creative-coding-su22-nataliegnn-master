@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Survey</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.3.1/p5.js"></script>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <meta charset="utf-8" />
+  
+<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/UChicago-PL/cs11111-assets/prelude.js" ></script>
+</head>
+  <body>
+    <div id="startContainer">
+      <p>Welcome to the survey! Press the button to start whenever you're ready.</p>
+      <input
+        type="button"
+        id="startSurvey"
+        class="button"
+        value="Start survey"
+      />
+    </div>
+    <!-- An example, placeholder survey question and UI -->
+    <div id="container">
+      <h1>Page 1 / 10</h1>
+      <p>The boy could not solve the problem so he asked for help.</p>
+      <h1>Question</h1>
+      <p>Did the boy ask for help?</p>
+      <input type="radio" name="radioOption" id="yes" value="Yes" />
+      <label for="yes">Yes</label><br />
+      <input type="radio" name="radioOption" id="no" value="No" />
+      <label for="no">No</label><br />
+      <input
+        type="button"
+        id="submitAnswer"
+        class="button"
+        value="Submit answer"
+      />
+      <input
+        type="button"
+        id="nextQuestion"
+        class="button"
+        value="Next question"
+      />
+    </div>
+
+    <!-- Firebase configuration -->
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-database.js"></script>
+    <script>
+      // TODO: Uncomment and add your configuration info
+      var firebaseConfig = {
+        apiKey:
+          "AIzaSyAEJUrgpKsGM7cZVdzvGur1GraS-yMHEmY",
+        authDomain:
+          "project-name-40aee.firebaseapp.com",
+        databaseURL:
+          "https://project-name-40aee-default-rtdb.firebaseio.com",
+        projectId:
+          "project-name-40aee",
+        storageBucket:
+          "project-name-40aee.appspot.com",
+        messagingSenderId:
+          "893932304529",
+        appId:
+          "1:893932304529:web:1ccdc66823019bfadea730",
+      };
+      firebase.initializeApp(firebaseConfig);
+    </script>
+
+    <!-- Your typo injection functions -->
+    <script src="typos.js"></script>
+
+    <!-- Your survey sentences and questions -->
+    <script src="tasks.js"></script>
+
+    <!-- Your survey user interface and application -->
+    <script src="sketch.js"></script>
+  </body>
+</html>

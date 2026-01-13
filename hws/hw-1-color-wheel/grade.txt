@@ -1,0 +1,13 @@
+HW1 - Color Wheel
+https://github.com/UChicago-PL/creative-coding-su22-nataliegnn/pull/1
+Score: 10 / 10
+Correct number and coloring of wedges (2): 2
+Correct sizes and positions of wedges (2): 2
+Correct number and coloring of gem components (2): 2
+Gem components have correct shape and are arranged correctly (2): 2
+Code style: No lint warnings or errors (2): 2
+Other deductions or additions: 
+
+
+COMMENTS: 
+Great job! You've satisfied all of the requirements, your code is really neat, and your color wheel looks perfect. I've left a few comments about your code, but keep up the great work!
