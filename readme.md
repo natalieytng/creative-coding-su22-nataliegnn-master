@@ -1,5 +1,8 @@
 # Creative Coding - Homework Repo
 
-This is a code repository for all of the work you will produce throughout this course. You are intended to do all of your work in the [course editor](https://editor.cs111.org/) which will allow you to automatically submit your work to this repo (no command line trickery required!).
+This is all the homework assignments I did over the course of the UChicago Summer Session Creative Coding class I took with professor Ravi Chugh in 2022. We used a specific course editor https://editor.cs111.org/. 
 
-After you have submitted an assignment in editor it will create a "pull request" which you will be able to see in the pull request tab at the top of the page. Please do not merge the pull requests yourself. A grader will do this after they've finished grading your assignment. Ideally you shouldn't need to modify this repo at all.
+## Contents
+
+* `readme.md`: this file describes the repo
+* `hws`: this folder contains the homework assignments we did. 
