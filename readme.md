@@ -6,3 +6,4 @@ This is all the homework assignments I did over the course of the UChicago Summe
 
 * `readme.md`: this file describes the repo
 * `hws`: this folder contains the homework assignments we did. 
+* `grading-summary.txt`: this file contains my grades for the class.
